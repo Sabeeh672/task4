@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap 5 Lab 4</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" 
+        rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" 
+        crossorigin="anonymous">
+</head>
+
+<body class="bg-light">
+
+  <div class="container my-5">
+    <h2 class="text-center text-primary mb-4">Bootstrap 5 Lab 4 – Layout & Class Practice</h2>
+
+    <!-- Task 1: Small and Medium Columns -->
+    <h4 class="mt-4">1. Using small and medium columns in a row</h4>
+    <div class="row text-center">
+      <div class="col-sm-2  bg-info text-white p-3">Column 1</div>
+      <div class="col-sm-4  bg-success text-white p-3">Column 2</div>
+      <div class="col-sm-6  bg-warning text-white p-3">Column 3</div>
+    </div>
+    <br><br>
+    <div class="row text-center">
+      <div class="col-md-2  bg-info text-white p-3">Column 1</div>
+      <div class="col-md-4  bg-success text-white p-3">Column 2</div>
+      <div class="col-md-6  bg-warning text-white p-3">Column 3</div>
+    </div>
+    <p class="mt-2"><strong>Effect:</strong> On small screens, each column takes equal space (col-sm-4).  
+      On medium and larger screens, they adjust according to col-md sizes.</p>
+
+    <hr>
+
+    <!-- Task 2: Container variations -->
+    <h4 class="mt-4">2. Container classes with padding & fluid container</h4>
+    <div class="container-sm bg-light border p-3 my-2">.container-sm (Small fixed width)</div>
+    <div class="container-md bg-light border p-3 my-2">.container-md (Medium fixed width)</div>
+    <div class="container-lg bg-light border p-3 my-2">.container-lg (Large fixed width)</div>
+    <div class="container-fluid bg-secondary text-white p-3 my-2">.container-fluid (Full width across screen)</div>
+    <p><strong>Effect:</strong> Different containers control how wide the content is depending on screen size.  
+      The fluid container stretches across the full screen width.</p>
+
+    <hr>
+
+    <!-- Task 3: Five columns with order -->
+    <h4 class="mt-4">3. Five columns in a row with order</h4>
+    <div class="row text-center">
+      <div class="col bg-danger text-white p-2 order-3">Col 1 (order 3)</div>
+      <div class="col bg-primary text-white p-2 order-1">Col 2 (order 1)</div>
+      <div class="col bg-warning text-dark p-2 order-2">Col 3 (order 2)</div>
+      <div class="col bg-success text-white p-2 order-5">Col 4 (order 5)</div>
+      <div class="col bg-info text-dark p-2 order-4">Col 5 (order 4)</div>
+    </div>
+    <p class="mt-2"><strong>Effect:</strong> The <code>order</code> class changes the visual position of columns regardless of HTML order.</p>
+
+    <hr>
+
+    <!-- Task 4: Gutter spacing -->
+    <h4 class="mt-4">4. Using gutter classes (gx-*, gy-*)</h4>
+    <div class="row gx-5 gy-3">
+      <div class="col-4 bg-secondary text-white p-3">Column 1</div>
+      <div class="col-4 bg-dark text-white p-3">Column 2</div>
+      <div class="col-4 bg-primary text-white p-3">Column 3</div>
+    </div>
+    <p class="mt-2"><strong>Effect:</strong> <code>gx-*</code> adds horizontal space and <code>gy-*</code> adds vertical space between columns.</p>
+
+    <hr>
+
+    <!-- Task 5: Display utility classes -->
+    <h4 class="mt-4">5. Display utility classes (d-inline, d-block, d-flex)</h4>
+    <div class="border p-2">
+      <span class="bg-warning text-dark p-2 d-inline">Inline</span>
+      <span class="bg-info text-white p-2 d-block mt-2">Block</span>
+      <div class="d-flex justify-content-around bg-light p-2 mt-2 border">
+        <div class="bg-success text-white p-2">Flex 1</div>
+        <div class="bg-danger text-white p-2">Flex 2</div>
+        <div class="bg-primary text-white p-2">Flex 3</div>
+      </div>
+    </div>
+    <p class="mt-2"><strong>Effect:</strong> <code>d-inline</code> displays inline,  
+      <code>d-block</code> takes full width, and <code>d-flex</code> arranges items flexibly in a row.</p>
+
+    <hr>
+
+    <!-- Task 6: Z-index demonstration -->
+    <h4 class="mt-4">6. Z-index classes (z-1, z-2, etc.)</h4>
+    <div class="position-relative" style="height: 150px;">
+      <div class="position-absolute bg-danger text-white p-3 z-1" style="top:30px; left:30px;">z-1</div>
+      <div class="position-absolute bg-primary text-white p-3 z-2" style="top:50px; left:60px;">z-2</div>
+      <div class="position-absolute bg-warning text-dark p-3 z-3" style="top:70px; left:90px;">z-3</div>
+    </div>
+    <p><strong>Effect:</strong> Higher z-index values appear above lower ones.</p>
+
+    <hr>
+
+    <!-- Task 7: Headings and Display classes -->
+    <h4 class="mt-4">7. Headings (h1–h6) and display classes (display-1–6)</h4>
+    <p class="h1">This is h1</p>
+    <p class="h2">This is h2</p>
+    <p class="h3">This is h3</p>
+    <p class="h4">This is h4</p>
+    <p class="h5">This is h5</p>
+    <p class="h6">This is h6</p>
+    <p class="display-1">Display 1</p>
+    <p class="display-2">Display 2</p>
+    <p class="display-3">Display 3</p>
+    <p class="display-4">Display 4</p>
+    <p class="display-5">Display 5</p>
+    <p class="display-6">Display 6</p>
+    <p><strong>Effect:</strong> Heading classes define semantic importance,  
+      while display classes are larger and for visual emphasis.</p>
+
+    <hr>
+
+    <!-- Task 8: Responsive image -->
+    <h4 class="mt-4">8. Responsive Image with Caption</h4>
+    <figure class="figure text-center">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Gull_portrait_ca_usa.jpg" 
+           class="figure-img img-fluid rounded" alt="Seagull">
+      <figcaption class="figure-caption text-center">A responsive seagull image (img-fluid)</figcaption>
+    </figure>
+    <p><strong>Effect:</strong> <code>img-fluid</code> makes the image resize automatically within its parent container.</p>
+
+    <hr>
+
+    <!-- Task 9: Tables -->
+    <h4 class="mt-4">9. Tables (small and normal)</h4>
+    <h6>Normal Table:</h6>
+    <table class="table table-bordered table-striped mb-4">
+      <thead class="table-dark">
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Course</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Ali</td><td>Web Development</td></tr>
+        <tr><td>2</td><td>Hina</td><td>Database</td></tr>
+        <tr><td>3</td><td>Ahmed</td><td>Networking</td></tr>
+      </tbody>
+    </table>
+
+    <h6>Small Table:</h6>
+    <table class="table table-sm table-hover table-bordered">
+      <thead class="table-secondary">
+        <tr>
+          <th>#</th><th>City</th><th>Population</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Karachi</td><td>14M</td></tr>
+        <tr><td>2</td><td>Lahore</td><td>11M</td></tr>
+        <tr><td>3</td><td>Islamabad</td><td>1M</td></tr>
+      </tbody>
+    </table>
+
+    <p><strong>Effect:</strong> <code>table-sm</code> reduces padding in table cells for a compact look.</p>
+  </div>
+
+</body>
+</html>
